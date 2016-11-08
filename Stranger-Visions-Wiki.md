@@ -1,6 +1,3 @@
-Stranger Vision Wiki
-====================
-
 Collecting of notes about the project.
 
 JavaScript DNA related libs
